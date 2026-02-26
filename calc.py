@@ -22,9 +22,9 @@ def calculator():
     print("5. Exit")
     
     while True:
-        choice = input("\nEnter choice (1/2/3/4/5): ")
+        choice = input("\nEnter choice: ")
         
-        if choice == '5':
+        if choice == '5' or 'exit' or 'Exit':
             print("Thank you for using the calculator!")
             break
         
